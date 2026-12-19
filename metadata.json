@@ -1,0 +1,6 @@
+{
+  "name": "Hisab App",
+  "description": "Mobile-first offline accounting app for small shop and workshop hisab in Banglish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
